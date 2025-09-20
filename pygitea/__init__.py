@@ -29,7 +29,7 @@ class API(object):
         self._baseuri = ''.join([baseuri, self._api_baseroute])
         self._token = token
 
-    # Aliases to `call`, this should be prefered entry-points
+    # Aliases to `call`, this should be preferred entry-points
     def post(self, path, params=None, json=None):
         return self.call(path, method='post', params=params, json=json)
 
@@ -58,7 +58,7 @@ class API(object):
         # Check if request needs auth token
         if path.split('/')[1] == 'admin' and self._token is None:
             raise PygiteaRequestException(
-                'Resource \'{}\' require an authentification token.'.format(path)
+                'Resource \'{}\' require an authentication token.'.format(path)
             )
         else:
             params['token'] = self._token

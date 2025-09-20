@@ -17,8 +17,8 @@ api.get('/version')
 api.get('/orgs/an-organisation/members')
 ```
 
-### Authentification token
-Setup authentification token:
+### Authentication token
+Setup authentication token:
 
 ```python
 import pygitea
@@ -37,7 +37,7 @@ api.put('route')   # Send PUT query to route
 ### Alternative API method
 ```python
 # Send GET query to route with parameters
-api.call('route', method='get', params={"body": "Egg, bacon, sausages and SPAM")
+api.call('route', method='get', params={"body": "Egg, bacon, sausages and SPAM"})
 ```
 
 ## Exceptions
@@ -46,7 +46,7 @@ api.call('route', method='get', params={"body": "Egg, bacon, sausages and SPAM")
 Exceptions are raised before sending query. If API respond error message no exception will be raised (for the moment, at least)
 
 
-### Authentification token
+### Authentication token
 
 
 If auth token is not set when you are trying to access to a protected resource:
@@ -58,7 +58,7 @@ api.delete('/admin/users/arount')
 
 
 ```
-pygitea.PygiteaRequestException: Resource '/admin/users/{username}' require an authentification token.
+pygitea.PygiteaRequestException: Resource '/admin/users/{username}' require an authentication token.
 ```
 
 
